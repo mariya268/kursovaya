@@ -1,0 +1,5 @@
+﻿  Source.cpp
+C:\Users\User\Desktop\kursovaya\kursovaya\Source.cpp(332,13): warning C4244: =: преобразование "double" в "int", возможна потеря данных
+C:\Users\User\Desktop\kursovaya\kursovaya\Source.cpp(376,17): warning C4244: =: преобразование "double" в "int", возможна потеря данных
+C:\Users\User\Desktop\kursovaya\kursovaya\Source.cpp(449,17): warning C4244: =: преобразование "double" в "int", возможна потеря данных
+  kursovaya.vcxproj -> C:\Users\User\Desktop\kursovaya\x64\Debug\kursovaya.exe
